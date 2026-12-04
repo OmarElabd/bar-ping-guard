@@ -1,0 +1,10 @@
+{
+	"id": "snd_ping_guard",
+	"version": "1.0.0",
+	"display_name": "Ping Guard",
+	"author": "OmarElabd",
+	"discord_link": "",
+	"github_link": "https://github.com/OmarElabd/bar-ping-guard",
+	"description": "Replaces Mapmark Ping to stop ping spam: rate-limits ping sounds per player and plays at most one sound per burst for pings that aren't on your units. No limits while spectating.",
+	"last_updated": "2026-12-04T05:18:47.000Z"
+}
